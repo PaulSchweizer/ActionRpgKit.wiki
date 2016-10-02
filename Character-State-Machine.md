@@ -1,0 +1,1 @@
+![Character State Machine Graph](https://docs.google.com/drawings/d/1u3j8f_Rx8k8cq9LaDEzYSrx2WEiv5DSDcNi7sZ1nmNU/pub?w=939&h=760)
